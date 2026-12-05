@@ -56,7 +56,7 @@ official_sources:
 - Паспорт
 - ВНЖ или [Ричевута](../upon-arrival/ricevuta.md)
 - [Прописка](../upon-arrival/residenza.mdx)
-- [Codice Fiscale](../business/codice-fiscale.mdx)
+- [Codice Fiscale](../business/codice-fiscale.mdx) - лучше свежий сертификат (до 30 дней)
 
 Дополнительно для бизнес счета:
 - Подтверждение открытия [Partita IVA](../business/partita-iva.md)
@@ -64,7 +64,7 @@ official_sources:
 
 ### ⛺️ Открытие базового счета (Conto di base) 
 
-Открывают только в крупных банках:
+Обычно открывают крупные банки (хотя по закону должны открывать все без исключения):
 - 🟢 [Intesa SanPaolo ↗](https://www.intesasanpaolo.com/)
 - 🔴 [UniCredit ↗](https://www.unicredit.it/)  
 - 🟡 [Poste Italiane ↗](https://www.poste.it/conti-correnti-bancoposta/conto-corrente-bancoposta-di-base)
@@ -95,6 +95,7 @@ official_sources:
 - Открывают по ричевуте и визе D.
 - Итальянский IBAN.
 - Тип пластиковой карты выбирает система, можно создать виртуальную Visa/MasterCard.
+- Входящие SWIFT и SEPA бесплатно.
 - Можно использовать для Partita IVA ***только*** с пакетом [Pro ↗](https://www.revolut.com/revolut-pro/)  
   **Порядок действий:**
     - Открываете обычный счет (Personal) заранее, по ричевуте.
@@ -107,6 +108,7 @@ official_sources:
 Нео-банк от UniCredit, тариф Buddy.
 - Итальянский IBAN.
 - Можно выбрать Visa/MasterCard.
+- Входящий SWIFT из не-ЕС стран ~10 €, SEPA бесплатно.
 - Можно использовать для Partita IVA.
 
 🟢 [**isybank ↗**](https://www.isybank.com/)  

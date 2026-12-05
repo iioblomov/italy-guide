@@ -65,6 +65,7 @@ const sidebars = {
       label: '🚗 Авто и транспорт',
       items: [
         'transport/public',
+        'transport/rent-car',
         'transport/buy-car',
         'transport/get-license',
         'transport/exchange-license',
@@ -76,6 +77,7 @@ const sidebars = {
       items: [
         'health/insurance',
         'health/doctor-appointment',
+        'health/tessera-sanitaria',
       ],
     },
   ],
